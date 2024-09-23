@@ -58,6 +58,6 @@ Form data can be sent to the action URL using either POST or GET.
 Unit that is relative in size to the font size in the html element.
 
 ### Form types
-> `text` allows any text in the input
-> `email` only allows emails with an @ and a . in the address.
-> `password` obscures the text and warns if the website does not use HTTPS
+> `text` allows any text in the input.<br>
+> `email` only allows emails with an @ and a . in the address.<br>
+> `password` obscures the text and warns if the website does not use HTTPS.
