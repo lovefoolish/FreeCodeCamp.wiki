@@ -61,3 +61,6 @@ Unit that is relative in size to the font size in the html element.
 > `text` allows any text in the input.<br>
 > `email` only allows emails with an @ and a . in the address.<br>
 > `password` obscures the text and warns if the website does not use HTTPS.
+
+### minlength
+Requires a minimum amount of characters to be entered into an input field.
