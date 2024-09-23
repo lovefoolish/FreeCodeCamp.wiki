@@ -83,3 +83,6 @@ These can be made using the select and option elements.
 > `<option value="3"></option>`<br>
 > `<option value="4"></option>`<br>
 > `</select>`
+
+### Styling input buttons
+> `input[name="password"]`
