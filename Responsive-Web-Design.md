@@ -1,4 +1,4 @@
-# Responsive Web Design
+# Learn HTML
 
 ### HTML doctype
 > `<!DOCTYPE html>`
