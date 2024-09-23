@@ -60,7 +60,12 @@ Unit that is relative in size to the font size in the html element.
 ### Form types
 > `text` allows any text in the input.<br>
 > `email` only allows emails with an @ and a . in the address.<br>
-> `password` obscures the text and warns if the website does not use HTTPS.
+> `password` obscures the text and warns if the website does not use HTTPS.<br>
+> `file` allows users to upload files as part of the form.<br>
+> `number` allows numerical characters in the input field.<br>
+> > 'min' and 'max' attributes can be added to this type to set min and max allowable values.
 
-### minlength
-Requires a minimum amount of characters to be entered into an input field.
+### pattern
+Sets requirement for characters and minimum length in a password type input.
+> `[a-z0-5]{8,}`
+
