@@ -84,5 +84,5 @@ These can be made using the select and option elements.
 > `<option value="4"></option>`<br>
 > `</select>`
 
-### Styling input buttons
+### Styling input according to attributes
 > `input[name="password"]`
