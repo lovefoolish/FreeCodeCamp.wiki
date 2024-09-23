@@ -40,3 +40,24 @@ Applies shadows to elements.
 Adds opacity to colours.
 > `rgba(0,0,0,0%)` adds opacity using RGB values<br>
 > `hsla(0,0%,0%,0%` adds opacity using HSL values
+
+# Learn HTML forms
+### vh
+The vh unit stands for viewport height, and is equal to 1% of the height of the viewport. This makes it relative to the viewport height.
+> `100vh`
+
+### Using the margin attribute to remove the horizontal scrollbar
+Set the margin in the body element to 0.
+
+### Form method attribute
+Form data can be sent to the action URL using either POST or GET.
+> `<form action="" method="get">`<br>
+> `<form action="" method="post">`
+
+### rem
+Unit that is relative in size to the font size in the html element.
+
+### Form types
+> `text` allows any text in the input
+> `email` only allows emails with an @ and a . in the address.
+> `password` obscures the text and warns if the website does not use HTTPS
