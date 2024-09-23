@@ -54,6 +54,11 @@ Form data can be sent to the action URL using either POST or GET.
 > `<form action="" method="get">`<br>
 > `<form action="" method="post">`
 
+### Linking labels and form elements
+This can be done by adding identifying attributes to both fields
+> `<label for="name">`<br>
+> `<input type="text" id="name">`
+
 ### rem
 Unit that is relative in size to the font size in the html element.
 
@@ -69,3 +74,12 @@ Unit that is relative in size to the font size in the html element.
 Sets requirement for characters and minimum length in a password type input.
 > `[a-z0-5]{8,}`
 
+### Dropdown menus
+These can be made using the select and option elements.
+> `<select>`<br>
+> `<option value=""></option>`<br>
+> `<option value="1"></option>`<br>
+> `<option value="2"></option>`<br>
+> `<option value="3"></option>`<br>
+> `<option value="4"></option>`<br>
+> `</select>`
